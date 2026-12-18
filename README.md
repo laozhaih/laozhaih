@@ -1,4 +1,6 @@
-你好，我是 **老宅**（laozhaih）。，写 Unity / C#。
+<img src="./assets/banner.svg" width="100%" alt="老宅" />
+
+你好，我是 **老宅**（laozhaih）。做 2D 横版平台游戏，写 Unity / C#，最近主要在琢磨游戏里的镜头该怎么跟才好用。
 
 ### 在做的项目
 
@@ -8,6 +10,10 @@
 - 房间切换支持推、切、拉三种接镜方式
 - 震屏带衰减曲线，不会一抖就停
 - 跟随 / 前瞻 / 边界 / 缩放 / 兴趣点，全都能在 Inspector 里调
+
+### 技术栈
+
+<img src="./assets/stack.svg" width="100%" alt="Unity, C#, Python, Blender, Git, VS Code" />
 
 ### 一点近况
 
@@ -21,12 +27,12 @@
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=laozhaih&show_icons=true&hide=issues,prs&hide_rank=true&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=8B949E" alt="GitHub 数据" />
+<img src="https://github-readme-stats.vercel.app/api?username=laozhaih&show_icons=true&hide=issues,prs&hide_rank=true&bg_color=FFFFFF&border_color=D8DEE4&title_color=1F2328&text_color=57606A&icon_color=57606A" alt="GitHub 数据" />
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=laozhaih&repo=camera-feel-2d&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=8B949E" alt="camera-feel-2d" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=laozhaih&repo=camera-feel-2d&bg_color=FFFFFF&border_color=D8DEE4&title_color=1F2328&text_color=57606A&icon_color=57606A" alt="camera-feel-2d" />
 
 </td>
 </tr>
@@ -34,6 +40,6 @@
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=laozhaih&label=%E8%AE%BF%E5%AE%A2&color=30363d&style=flat-square" alt="访客" />
+<img src="https://komarev.com/ghpvc/?username=laozhaih&label=%E8%AE%BF%E5%AE%A2&color=57606a&style=flat-square" alt="访客" />
 
 镜头手感上有什么想问的，直接开 issue 就行。

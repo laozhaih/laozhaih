@@ -1,98 +1,101 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="196" viewBox="0 0 1280 196" role="img" aria-label="技术栈">
   <defs>
-    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
-      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#f7f8fa"/>
+      <stop offset="1" stop-color="#eef0f3"/>
     </linearGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="0.2" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.38"/>
+    <linearGradient id="edgeLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="0" stop-color="#c9d1ff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#c9d1ff" stop-opacity="0"/>
     </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1f2328" flood-opacity="0.10"/>
+    </filter>
     <style>
-      .ico { fill:none; stroke:#e6edf3; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
-      .txt { font-family:'Segoe UI','Microsoft YaHei',system-ui,sans-serif; font-size:13px; fill:#8b949e; }
+      .ico { fill:none; stroke:#24292f; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+      .txt { font-family:'Segoe UI','Microsoft YaHei',system-ui,sans-serif; font-size:13px; fill:#57606a; }
     </style>
   </defs>
 
-  <ellipse cx="380" cy="70" rx="260" ry="110" fill="url(#glow)"/>
-  <ellipse cx="940" cy="120" rx="240" ry="100" fill="url(#glow)" opacity="0.55"/>
+  <ellipse cx="380" cy="66" rx="270" ry="96" fill="url(#glow)"/>
+  <ellipse cx="940" cy="110" rx="240" ry="90" fill="url(#glow)" opacity="0.5"/>
 
   <g transform="translate(268 30)">
+
     <!-- Unity -->
-    <g>
-      <g transform="translate(0 0)">
-        <rect width="96" height="96" rx="24" fill="url(#g1)" stroke="#ffffff" stroke-opacity="0.20"/>
-        <path d="M8 30 C28 8 60 6 88 22" stroke="url(#sheen)" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.5"/>
-        <g transform="translate(26 26) scale(1.8)">
-          <path class="ico" d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3Z"/>
-          <path class="ico" d="M3 7.5 12 12l9-4.5M12 12v9"/>
-        </g>
+    <g filter="url(#soft)">
+      <rect width="96" height="96" rx="24" fill="url(#tile)" stroke="#d8dee4"/>
+      <path d="M10 26 C30 8 62 8 86 22" stroke="url(#edgeLight)" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <g transform="translate(26 26) scale(1.8)">
+        <path class="ico" d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3Z"/>
+        <path class="ico" d="M3 7.5 12 12l9-4.5M12 12v9"/>
       </g>
-      <text class="txt" x="48" y="122" text-anchor="middle">Unity</text>
     </g>
+    <text class="txt" x="48" y="122" text-anchor="middle">Unity</text>
 
     <!-- C# -->
-    <g transform="translate(136 0)">
-      <rect width="96" height="96" rx="24" fill="url(#g1)" stroke="#ffffff" stroke-opacity="0.20"/>
-      <path d="M8 30 C28 8 60 6 88 22" stroke="url(#sheen)" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.5"/>
+    <g transform="translate(136 0)" filter="url(#soft)">
+      <rect width="96" height="96" rx="24" fill="url(#tile)" stroke="#d8dee4"/>
+      <path d="M10 26 C30 8 62 8 86 22" stroke="url(#edgeLight)" stroke-width="8" fill="none" stroke-linecap="round"/>
       <g transform="translate(26 26) scale(1.8)">
         <path class="ico" d="M10.4 5.6 8.6 18.4M16 5.6 14.2 18.4M5.8 9.4h13M4.8 14.6h13"/>
       </g>
-      <text class="txt" x="48" y="122" text-anchor="middle">C#</text>
     </g>
+    <text class="txt" x="184" y="122" text-anchor="middle">C#</text>
 
     <!-- Python -->
-    <g transform="translate(272 0)">
-      <rect width="96" height="96" rx="24" fill="url(#g1)" stroke="#ffffff" stroke-opacity="0.20"/>
-      <path d="M8 30 C28 8 60 6 88 22" stroke="url(#sheen)" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.5"/>
+    <g transform="translate(272 0)" filter="url(#soft)">
+      <rect width="96" height="96" rx="24" fill="url(#tile)" stroke="#d8dee4"/>
+      <path d="M10 26 C30 8 62 8 86 22" stroke="url(#edgeLight)" stroke-width="8" fill="none" stroke-linecap="round"/>
       <g transform="translate(26 26) scale(1.8)">
         <path class="ico" d="M4.6 7.2 9.4 12l-4.8 4.8"/>
         <path class="ico" d="M10.6 7.2 15.4 12l-4.8 4.8"/>
         <path class="ico" d="M10.8 18.6h9"/>
       </g>
-      <text class="txt" x="48" y="122" text-anchor="middle">Python</text>
     </g>
+    <text class="txt" x="320" y="122" text-anchor="middle">Python</text>
 
     <!-- Blender -->
-    <g transform="translate(408 0)">
-      <rect width="96" height="96" rx="24" fill="url(#g1)" stroke="#ffffff" stroke-opacity="0.20"/>
-      <path d="M8 30 C28 8 60 6 88 22" stroke="url(#sheen)" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.5"/>
+    <g transform="translate(408 0)" filter="url(#soft)">
+      <rect width="96" height="96" rx="24" fill="url(#tile)" stroke="#d8dee4"/>
+      <path d="M10 26 C30 8 62 8 86 22" stroke="url(#edgeLight)" stroke-width="8" fill="none" stroke-linecap="round"/>
       <g transform="translate(26 26) scale(1.8)">
         <path class="ico" d="M19.6 12a7.6 7.6 0 1 1-7.6-7.6"/>
         <circle class="ico" cx="12" cy="12" r="2.6"/>
         <path class="ico" d="M12 4.4 16 3"/>
       </g>
-      <text class="txt" x="48" y="122" text-anchor="middle">Blender</text>
     </g>
+    <text class="txt" x="456" y="122" text-anchor="middle">Blender</text>
 
     <!-- Git -->
-    <g transform="translate(544 0)">
-      <rect width="96" height="96" rx="24" fill="url(#g1)" stroke="#ffffff" stroke-opacity="0.20"/>
-      <path d="M8 30 C28 8 60 6 88 22" stroke="url(#sheen)" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.5"/>
+    <g transform="translate(544 0)" filter="url(#soft)">
+      <rect width="96" height="96" rx="24" fill="url(#tile)" stroke="#d8dee4"/>
+      <path d="M10 26 C30 8 62 8 86 22" stroke="url(#edgeLight)" stroke-width="8" fill="none" stroke-linecap="round"/>
       <g transform="translate(26 26) scale(1.8)">
         <circle class="ico" cx="7" cy="6.5" r="2.4"/>
         <circle class="ico" cx="7" cy="17.5" r="2.4"/>
         <circle class="ico" cx="17" cy="12" r="2.4"/>
         <path class="ico" d="M7 8.9v6.2M9.4 6.9 14.6 11"/>
       </g>
-      <text class="txt" x="48" y="122" text-anchor="middle">Git</text>
     </g>
+    <text class="txt" x="592" y="122" text-anchor="middle">Git</text>
 
     <!-- VS Code -->
-    <g transform="translate(680 0)">
-      <rect width="96" height="96" rx="24" fill="url(#g1)" stroke="#ffffff" stroke-opacity="0.20"/>
-      <path d="M8 30 C28 8 60 6 88 22" stroke="url(#sheen)" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.5"/>
+    <g transform="translate(680 0)" filter="url(#soft)">
+      <rect width="96" height="96" rx="24" fill="url(#tile)" stroke="#d8dee4"/>
+      <path d="M10 26 C30 8 62 8 86 22" stroke="url(#edgeLight)" stroke-width="8" fill="none" stroke-linecap="round"/>
       <g transform="translate(26 26) scale(1.8)">
         <path class="ico" d="M6.6 8 3.2 12l3.4 4"/>
         <path class="ico" d="M17.4 8 20.8 12l-3.4 4"/>
         <path class="ico" d="M13.6 6 10.4 18"/>
       </g>
-      <text class="txt" x="48" y="122" text-anchor="middle">VS Code</text>
     </g>
+    <text class="txt" x="728" y="122" text-anchor="middle">VS Code</text>
+
   </g>
 </svg>

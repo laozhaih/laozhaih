@@ -8,10 +8,10 @@
   <img src="https://img.shields.io/badge/REPOS-4-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=1b1038" alt="repositories" />
 </a>
 <a href="#-最近在折腾">
-  <img src="https://img.shields.io/badge/FOCUS-镜头手感-22d3ee?style=for-the-badge&logo=unity&logoColor=white&labelColor=0f2430" alt="focus" />
+  <img src="https://img.shields.io/badge/FOCUS-镜头手感-0e7490?style=for-the-badge&logo=unity&logoColor=white&labelColor=0f2430" alt="focus" />
 </a>
 <a href="https://github.com/laozhaih?tab=stars">
-  <img src="https://img.shields.io/badge/STARRED-2-f472b6?style=for-the-badge&logo=starship&logoColor=white&labelColor=2a1226" alt="stars" />
+  <img src="https://img.shields.io/badge/STARRED-2-be185d?style=for-the-badge&logo=starship&logoColor=white&labelColor=2a1226" alt="stars" />
 </a>
 
 </div>
@@ -64,8 +64,8 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/Made%20with-Unity%20%2B%20C%23-a78bfa?style=flat-square&labelColor=120c25" alt="" />
-<img src="https://img.shields.io/badge/Style-Glassmorphism%203D-22d3ee?style=flat-square&labelColor=0f2430" alt="" />
-<img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026.12-f472b6?style=flat-square&labelColor=2a1226" alt="" />
+<img src="https://img.shields.io/badge/Style-Glassmorphism%203D-0e7490?style=flat-square&labelColor=0f2430" alt="" />
+<img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026.12-be185d?style=flat-square&labelColor=2a1226" alt="" />
 
 <sub>把镜头调舒服，比把画面做漂亮更难。</sub>
 

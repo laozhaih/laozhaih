@@ -9,10 +9,6 @@
 - 震屏带衰减曲线，不会一抖就停
 - 跟随 / 前瞻 / 边界 / 缩放 / 兴趣点，全都能在 Inspector 里调
 
-### 技术栈
-
-<img src="./assets/stack.svg" width="100%" alt="Unity, C#, Python, Blender, Git, VS Code" />
-
 ### 一点近况
 
 - 在学 Blender，想把低模道具和场景块也自己出

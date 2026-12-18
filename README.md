@@ -1,6 +1,6 @@
 <img src="./assets/banner.svg" width="100%" alt="老翟" />
 
-你好，我是 **老翟**（laozhaih）。做 2D 横版平台游戏，写 Unity / C#，最近主要在琢磨游戏里的镜头该怎么跟才好用。
+你好，我是 **老宅**（laozhaih）。，写 Unity / C#。
 
 ### 在做的项目
 
